@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: cd0e92d6ede754cec91957c82e0175b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 0b8eff8ccf31e40148724567afefc751, type: 2}
+      objectReference: {fileID: 2100000, guid: 78a5bb5fe4218499e81896716fcf6269, type: 2}
     - target: {fileID: 919132149155446097, guid: cd0e92d6ede754cec91957c82e0175b2, type: 3}
       propertyPath: m_Name
       value: common-forget-me-not
