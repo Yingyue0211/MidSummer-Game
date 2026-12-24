@@ -81,7 +81,7 @@ Shader "SevenFlowers/GrassWind"
                          + sin(t * 3.1 + r * 12.0) * _WindStrength * 0.18 * bend;
                 posWS.y -= abs(sway) * 0.35 * bend;
 
-                OUT.positionCS = mul(UNITY_MATRIX_VP, float4(posWS, 1.0));
+                OUT.positionCS = TransformWorldToHClip(posWS);
                 OUT.normalWS = TransformObjectToWorldNormal(IN.normalOS);
 
                 // lighten toward the tip for a sunlit meadow feel

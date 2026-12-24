@@ -92,7 +92,7 @@ Shader "SevenFlowers/FlowerWind"
                 posWS.z += offset.y * strength * bend;
                 posWS.y -= abs(sway) * strength * 0.25 * bend;
 
-                OUT.positionCS = mul(UNITY_MATRIX_VP, float4(posWS, 1.0));
+                OUT.positionCS = TransformWorldToHClip(posWS);
                 OUT.normalWS = TransformObjectToWorldNormal(IN.normalOS);
                 OUT.color = IN.color;
                 return OUT;
